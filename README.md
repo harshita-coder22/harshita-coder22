@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Harshita
 
-<!--
-**harshita-coder22/harshita-coder22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer | Building responsive dashboards & modern UI
+🔐 Learning Cyber Security (SOC Analysis, Log Analysis, Linux)
 
-Here are some ideas to get you started:
+## 🚀 What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Create responsive and user-friendly websites
+* Build modern dashboards using React
+* Fix frontend bugs and improve UI/UX
+
+## 🛠 Tech Stack
+
+* HTML, CSS, JavaScript, React
+* GitHub, VS Code
+* Basics of Web Security
+
+## 📌 Featured Projects
+
+* Zorvyn Dashboard (React + UI Dashboard)
+* Sentiment Analysis App (ML + Streamlit)
+* Web Security Scanner (Basic Vulnerability Testing)
+
+## 📫 Connect with Me
+
+* GitHub: https://github.com/harshita-coder22
