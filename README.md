@@ -1,26 +1,70 @@
-# Hi 👋, I'm Harshita
+# 👋 Hi, I'm Harshita
 
-💻 Frontend Developer | Building responsive dashboards & modern UI
-🔐 Learning Cyber Security (SOC Analysis, Log Analysis, Linux)
+💻 **Frontend Developer | Secure Web Enthusiast**
+🔐 Learning **Cyber Security (SOC Analysis | Log Analysis | Linux)**
+🚀 Passionate about building **responsive, modern & secure web applications**
 
-## 🚀 What I Do
+---
 
-* Create responsive and user-friendly websites
-* Build modern dashboards using React
-* Fix frontend bugs and improve UI/UX
+## 🌟 About Me
 
-## 🛠 Tech Stack
+* 🎓 BCA (Cloud & Security Specialization)
+* 💼 6 months experience as **Cyber Security Consultant**
+* 🌐 Currently working on **Frontend & Web Projects**
+* 📚 Learning SOC Analysis from TryHackMe
+* 🎯 Goal: Become a **Secure Web Developer (Frontend + Security)**
 
-* HTML, CSS, JavaScript, React
-* GitHub, VS Code
-* Basics of Web Security
+---
+
+## 🚀 What I Can Do
+
+✔ Build responsive websites (HTML, CSS, JS, React)
+✔ Create modern dashboards & UI
+✔ Fix frontend bugs & improve UI/UX
+✔ Basic website security checks & suggestions
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Frontend
+
+HTML | CSS | JavaScript | React
+
+### 🎨 UI/UX
+
+Figma | Responsive Design
+
+### 🔐 Cyber Security (Learning)
+
+Linux | Log Analysis | Web Security Basics
+
+---
 
 ## 📌 Featured Projects
 
-* Zorvyn Dashboard (React + UI Dashboard)
-* Sentiment Analysis App (ML + Streamlit)
-* Web Security Scanner (Basic Vulnerability Testing)
+🔹 **Zorvyn Dashboard**
+👉 Modern React dashboard with analytics, charts & dark/light mode
 
-## 📫 Connect with Me
+🔹 **Sentiment Analysis App**
+👉 ML-based sentiment analysis using Streamlit
 
-* GitHub: https://github.com/harshita-coder22
+🔹 **Web Security Scanner**
+👉 Basic vulnerability scanning tool (XSS, SQLi checks)
+
+---
+
+## 📊 GitHub Stats
+
+![Harshita's GitHub stats](https://github-readme-stats.vercel.app/api?username=harshita-coder22\&show_icons=true)
+
+---
+
+## 🌐 Let's Connect
+
+* 💼 GitHub: https://github.com/harshita-coder22
+
+---
+
+⭐ **Available for Freelance Work**
+🚀 Let's build something amazing together!
